@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil & Ucapan - Versi Cowok</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 32px 24px;
+      max-width: 420px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    }
+
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #38bdf8;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      color: #38bdf8;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 0.9rem;
+      color: #94a3b8;
+      margin-bottom: 20px;
+    }
+
+    .message {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #e2e8f0;
+      background: #0f172a;
+      padding: 16px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #0284c7;
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background 0.2s;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn:hover {
+      background: #0369a1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <!-- Ganti link gambar di bawah dengan foto cowok yang diinginkan -->
+    <img src="https://via.placeholder.com/150/0284c7/ffffff?text=Foto" alt="Foto Profil" class="avatar">
+    
+    <h1>Nama Lengkap Cowok</h1>
+    <p class="subtitle">Gamer • Coding Enthusiast • Santai</p>
+
+    <div class="message" id="pesan">
+      "Tetap semangat menjalani hari, jangan lupa istirahat dan kejar semua target tahun ini!"
+    </div>
+
+    <button class="btn" onclick="gantiPesan()">Klik untuk Pesan Lain</button>
+  </div>
+
+  <script>
+    const daftarPesan = [
+      '"Tetap semangat menjalani hari, jangan lupa istirahat dan kejar semua target tahun ini!"',
+      '"Sukses terus buat proyek dan rencananya ke depan, bro!"',
+      '"Jangan terlalu keras sama diri sendiri, nikmati setiap prosesnya."'
+    ];
+    let index = 0;
+
+    function gantiPesan() {
+      index = (index + 1) % daftarPesan.length;
+      document.getElementById('pesan').innerText = daftarPesan[index];
+    }
+  </script>
+
+</body>
+</html>
